@@ -25,7 +25,7 @@ over only the patches you are interested in.
 
 ### Disable CA Verification
 
-**Thanks to:** [SciresM](https://github.com/SciresM) (original patches), [Adubbz](https://github.com/Adubbz) (porting assistance), [misson20000](https://github.com/misson20000) (porting), [tesnos](https://github.com/tesnos) (porting), [simontime](https://github.com/simontime) (porting), [thomasnet](https://github.com/thomasnet-mc) (porting),[Behemoth](https://github.com/HookedBehemoth) (porting), and [borntohonk](https://github.com/borntohonk) (porting).
+**Thanks to:** [SciresM](https://github.com/SciresM) (original patches), [Adubbz](https://github.com/Adubbz) (porting assistance), [misson20000](https://github.com/misson20000) (porting), [tesnos](https://github.com/tesnos) (porting), [simontime](https://github.com/simontime) (porting), [thomasnet](https://github.com/thomasnet-mc) (porting), [Behemoth](https://github.com/HookedBehemoth) (porting), [borntohonk](https://github.com/borntohonk) (porting), and [UltraMoonTrainer](https://github.com/UltraMoonTrainer) (porting).
 
 **Affected Titles:** ssl
 
